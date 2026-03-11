@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+  <meta name="description" content="Noticias actualizadas del mundo sobre política, economía, tecnología y sociedad. initial-scale=1.0">
+    <title>Pigueldi´s News</title>
+<style>
+.banner{
+  background-color:#1f2430;
+  padding:25px 0;
+}
+
+.banner h1{
+  color:white;
+  margin:0;
+  font-size:32px;
+  font-family:Arial, sans-serif;
+  text-align:center;
+  letter-spacing:1px;
+}
+</style>
+
+<style>
+  nav ul{
+  list-style:none;
+  padding:0;
+}
+
+nav li{
+  display:inline;
+  margin:0 15px;
+}
+
+nav a{
+  text-decoration:none;
+  color:black;
+}
+
+nav a:hover{
+  color:#1f2430;
+  font-weight:bold;
+}
+body{
+  text-align:center;
+}
+img{
+  display:block;
+  margin-left:auto;
+  margin-right:auto;
+}
+section, article, nav{
+  margin-left:auto;
+  margin-right:auto;
+  width:80%;
+}
+
+
+#paises{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:20px;
+}
+
+#paises article{
+  background:#f4f4f4;
+  padding:10px;
+  border-radius:8px;
+}
+
+@media (max-width:600px){
+  #paises{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+</head>
+<body>
+  <header class="banner">
+  <h1>Donde Hablamos De Las Noticias Al Rededor Del Mundo</h1>
+</header>
+<div style="width:80%; margin:0 auto; text-align:center;"></div>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#noticias">Noticias</a></li>
+            <li><a href="#paises">Países</a></li>
+        </ul>
+    </nav>
+    <div style="display:flex; align-items:center; justify-content:space-between; width:100%;">
+
+  <img src="https://pbs.twimg.com/media/GxjFoRWXUAA7lyy?format=jpg&name=small"
+alt="Imagen representativa de noticias internacionales"
+style="width:200px; height:auto; display:block;">
+</div>
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>
+          En la actualidad, las noticias alrededor del mundo reflejan una realidad diversa y cambiante, donde los avances tecnológicos, los desafíos ambientales, los conflictos políticos y los logros sociales conviven diariamente. Desde innovaciones científicas que prometen mejorar la calidad de vida hasta crisis humanitarias que exigen atención internacional, la información global permite comprender mejor cómo los acontecimientos en un país pueden influir en otros. Mantenerse informado sobre estos sucesos no solo amplía el conocimiento, sino que también fomenta una visión crítica y consciente del entorno mundial.
+        </p>
+      </section>
+      <section id="noticias">
+        <h2>Noticias</h2>
+        <p>Las noticias globales informan sobre eventos relevantes que impactan la economía, la política, la ciencia y la sociedad, permitiendo entender mejor el contexto internacional actual.</p>
+      </section>
+    <section>
+      <h2>Lo mas Impactante del Momento</h2>
+      <iframe width="640" height="360"
+      src="https://www.youtube.com/embed/hZVkO0B11-U"
+      allowfullscreen></iframe>        
+      
+      </section>
+<h2>Países</h2>
+      <section id="paises">
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('estados-unidos', this)">+</button>
+<script>
+function toggle(id,btn){
+ let el=document.getElementById(id);
+ el.hidden=!el.hidden;
+ btn.textContent=el.hidden?"+":"−";
+}
+</script>
+          <h3>Estados Unidos</h3>
+          <div id="estados-unidos" hidden>
+          <p>A finales de febrero Estados Unidos e Israel realizaron ataques contra Irán, lo que provocó una fuerte escalada militar en Medio Oriente..</p>
+          <img src="data:image/jpeg;base64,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"
+          alt="Imagen representativa sobre guerra de estados unidos contra iran"
+          style="width:200px; height:auto; display:block;">
+          </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('china', this)">+</button>
+          <h3>China</h3>
+           <div id="china" hidden>
+          <p>Tras el dictamen de la Corte Suprema que determinó que el presidente Donald Trump se excedió en sus funciones, China instó a Washington a levantar los aranceles impuestos a sus socios comerciales. Beijing advirtió que el proteccionismo es un "callejón sin salida" y que las guerras comerciales no dejan ganadores. Por su parte, Corea del Sur expresó preocupación por la incertidumbre sobre los reembolsos de pagos que podrían exigirse tras la nulidad de dichas tarifas.
+          </p>
+          <img src="data:image/jpeg;base64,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""
+          alt="Imagen representativa sobre china"
+          style="width:200px; height:auto; display:block;">
+           </div>
+        </article>
+          
+
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('japon', this)">+</button>
+          <h3>Japón</h3>
+           <div id="japon" hidden>
+          <p>Innovaciones en robótica y sostenibilidad energética lo mantienen como referente tecnológico y científico.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('alemania', this)">+</button>
+          <h3>Alemania</h3>
+           <div id="alemania" hidden>
+          <p>Francia, Grecia, Italia y España salen en apoyo de la isla mediterránea, miembro de la UE pero no de la OTAN, tras el ataque de un dron.</p>
+          <img src="https://imagenes.elpais.com/resizer/v2/XZECLLNHRJCY7ATGE7ERVT62QI.JPG?auth=6393f62b163990e97028c4878cd41266b9ac368b8b7b14a7a9012f7b5609f091&width=1200"
+          alt="Imagen representativa sobre china"
+          style="width:200px; height:auto; display:block;">
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('brasil', this)">+</button>
+          <h3>Brasil</h3>
+           <div id="brasil" hidden>
+          <p>Protagonista en temas ambientales por la Amazonía y actor clave en la economía latinoamericana.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('canada', this)">+</button>
+          <h3>Canadá</h3>
+           <div id="canada" hidden>
+          <p>Reconocido por sus políticas de inclusión social, avances científicos y estabilidad económica.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('india', this)">+</button>
+          <h3>India</h3>
+           <div id="india" hidden>
+          <p>Una de las economías emergentes más importantes, con crecimiento tecnológico acelerado y misiones espaciales destacadas.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('francia', this)">+</button>
+          <h3>Francia</h3>
+           <div id="francia" hidden>
+          <p>Influyente en política internacional y cultura global, además de participar en decisiones clave de la Unión Europea.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('australia', this)">+</button>
+          <h3>Australia</h3>
+           <div id="australia" hidden>
+          <p>Economía y Finanzas
+            Temporada de Resultados: Las grandes empresas del índice ASX 200 están reportando sus beneficios semestrales. Se observa un crecimiento moderado en el sector bancario, aunque persisten preocupaciones por el costo de vida The Guardian Australia.
+            Superávit Presupuestario: El Tesoro Nacional confirmó que el país mantiene un superávit gracias a los altos precios de las materias primas (hierro y gas), lo que abre el debate sobre posibles rebajas de impuestos antes de las próximas elecciones ABC News Australia.
+            Defensa y Tecnología
+            Alianza AUKUS: Se anunciaron nuevos avances en la construcción de infraestructura en Adelaida para los futuros submarinos de propulsión nuclear. Australia busca acelerar la integración de tecnologías de inteligencia artificial en sus sistemas de defensa marítima The Sydney Morning Herald.
+            Ciberseguridad: El gobierno federal lanzó una alerta nacional tras un intento de hackeo coordinado a infraestructuras de salud, atribuyendo el origen a grupos de ransomware internacionales Sky News Australia.
+            Sociedad y Deportes
+            Crisis de Vivienda: Continúan las protestas en ciudades como Sídney y Melbourne exigiendo mayores subsidios para el alquiler, ya que la oferta de vivienda nueva sigue en niveles mínimos históricos News.com.au.
+            Tenis: Tras el cierre del Australian Open, la federación nacional anunció un plan de inversión masiva en academias juveniles para buscar al próximo gran campeón local The Age.</p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('cds', this)">+</button>
+          <h3>Corea del sur</h3>
+           <div id="cds" hidden>
+          <p>Relaciones Internacionales y Diplomacia
+            Cumbre con Brasil: El presidente surcoreano, Lee Jae-myung, recibió en Seúl a su homólogo brasileño, Luiz Inácio Lula da Silva. Ambos mandatarios acordaron elevar su relación a una "asociación estratégica" y retomar las negociaciones para un tratado de libre comercio con el Mercosur.
+            Conflicto con la Embajada Rusa: El gobierno de Seúl solicitó formalmente a la embajada de Rusia retirar una pancarta de 15 metros con el lema "La victoria será nuestra", colgada en vísperas del cuarto aniversario de la invasión a Ucrania. Corea del Sur calificó la propaganda como inaceptable.
+            Tensiones en el Norte: Kim Jong-un fue reelegido como secretario general del Partido de los Trabajadores en Corea del Norte, reforzando su postura de acelerar el programa nuclear, lo que mantiene en alerta a las fuerzas de defensa del Sur. 
+            Economía y Tecnología
+            Boom de Exportaciones: Las exportaciones surcoreanas crecieron un 23.5% en los primeros 20 días de febrero, impulsadas principalmente por una demanda histórica de semiconductores, que duplicaron sus cifras respecto al año anterior.
+            Litigio con Samsung: El gobierno surcoreano obtuvo una "victoria valiosa" en un tribunal de Londres, que anuló parcialmente una orden de pago de 100 millones de dólares al fondo de cobertura Elliott relacionada con la fusión de filiales de Samsung en 2015. 
+            Sociedad y Deportes
+            Justicia Histórica: El ex-presidente Yoon Suk-yeol fue sentenciado a cadena perpetua por su intento de imponer la ley marcial a finales de 2024, un caso que ha sacudido los cimientos políticos del país.
+            Éxito Olímpico: En el ámbito deportivo, el equipo femenino de patinaje de velocidad en pista corta consiguió la medalla de oro en la prueba de relevos, cumpliendo las expectativas de la delegación nacional. 
+        </p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('sudrafica', this)">+</button>
+          <h3>Sudáfrica</h3>
+           <div id="sudrafica" hidden>
+          <p>Economía y Finanzas
+            Presupuesto 2026: El Ministro de Finanzas, Enoch Godongwana, presentará el Proyecto de Ley de Presupuesto 2026 este miércoles. Los inversores están atentos a cómo el Tesoro manejará los niveles de deuda y si habrá nuevos impuestos para evitar un mayor endeudamiento CNBC Africa.
+            Hito Exportador: Sudáfrica concretó su primer gran envío de frutas (carozos) a China, abriendo un mercado de 200 mil millones de dólares para su industria agrícola PortalFruticola.
+            Sector Energético: El Consejo de Energía ha instado al gobierno a priorizar la infraestructura de la red eléctrica en el presupuesto, considerándola la base necesaria para el crecimiento económico y la creación de empleo Polity. 
+            Salud y Sociedad
+            Emergencia Ganadera: El país recibió un millón de vacunas para contener un brote crítico de fiebre aftosa que afecta gravemente al ganado, especialmente en la provincia de KwaZulu-Natal Animals Health.
+            Seguro Nacional de Salud (NHI): El presidente Cyril Ramaphosa acordó suspender la promulgación de las disposiciones de la Ley del Seguro Nacional de Salud hasta que el Tribunal Constitucional emita un fallo sobre los desafíos legales presentados por diversos sectores Moonstone.
+            Crisis de Agua: Se reportan esfuerzos continuos para restaurar el suministro tras una explosión en la planta de Rand Water que dejó a varias zonas de Gauteng sin servicio Prime News. 
+            Política y Cultura
+            Estado de la Nación (SONA): Tras el discurso del 12 de febrero, el debate político continúa. Ramaphosa ha delineado como prioridades el crecimiento inclusivo y la reducción del costo de vida SAnews.
+            Semana de Lenguas Africanas: Del 21 al 28 de febrero se celebra la preservación de las lenguas indígenas, coincidiendo con el compromiso del gobierno de reformar la Ley de Idiomas Oficiales Department Sport, Arts and Culture. 
+            </p>
+           </div>
+        </article>
+      
+        <article>
+          <button style="float: inline-start; background-color: #a7bcf7;" onclick="toggle('mexico', this)">+</button>
+          <h3>México</h3>
+           <div id="mexico" hidden>
+          <p>Seguridad y Justicia
+            Abatimiento de "El Mencho": La Fiscalía General de la República (FGR) confirmó la identificación genética de los restos de "El Mencho", luego de un operativo de las fuerzas federales en Jalisco.
+            Gabinete de Seguridad: La presidenta Claudia Sheinbaum convocó a una reunión urgente con su gabinete legal y ampliado, incluyendo a los secretarios de Defensa, Marina y Gobernación, para evaluar las repercusiones del operativo Azteca Noticias.
+            Reacción Internacional: El presidente de Estados Unidos, Donald Trump, instó a México a "redoblar esfuerzos" contra los cárteles tras la noticia, mientras que EE. UU. y Canadá emitieron alertas de viaje para sus ciudadanos debido a reportes de bloqueos y actividad criminal en diversas zonas El Universal.
+            Sucesión en el CJNG: Ya se reportan movimientos internos dentro del cártel, con varios miembros identificándose como posibles sucesores al mando de la organización.
+            Deportes
+            Violencia en el fútbol: Un partido de la Liga MX Femenil tuvo que ser suspendido debido a detonaciones de arma de fuego registradas a las afueras del estadio El Universal.
+            Selección Mexicana: A pesar del clima de inseguridad, el partido amistoso entre México e Islandia en Querétaro sigue en pie. Los boletos ya están a la venta para el encuentro en el Estadio Corregidora El Universal.
+            Salud y Otros Temas
+            Campaña de Vacunación: Ante un aumento que supera los 10 mil casos de sarampión, las autoridades han activado campañas de vacunación en 11 estados del país.
+            Tren Maya: Las obras enfrentan nuevas suspensiones judiciales derivadas de señalamientos por falta de transparencia en su ejecución Plano Informativo.
+           </p>
+           </div>
+        </article>
+      
+      </section>
+    </script></div><div class="n"><div class="n"> <a href="#" title="Ir arriba"><img alt="Ir arriba" src="http://2.bp.blogspot.com/_qgZA1ny_dAs/S0QFsV1WD7I/AAAAAAAADhs/ZBKrnpzqBrk/s200/arrow8a.png" style=position:fixed;bottom:0;right:0;/></a> </div>
+  </body>
+</html>
